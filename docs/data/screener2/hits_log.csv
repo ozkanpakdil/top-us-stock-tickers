@@ -1,7 +1,4 @@
 date,symbol,industry,close,marketCap,vcp,contractions,volatilityRatio,pe,peTrend,fcfTrend,epsTrend,freeFloatPct,closelyHeldPct,employees,rulesPassed,score
-2026-08-31,SLAB,Technology,219.01,7307654327,true,12,0.43,,unknown,unknown,unknown,,,1930,7,31.71
-2026-08-31,HCXY,Finance,25.04,4549159102,true,11,0.44,,unknown,unknown,unknown,,,100,4,26.69
-2026-08-31,RAMP,Technology,37.76,2295618520,true,8,0.2,,unknown,unknown,unknown,,,1300,7,24.4
 2026-09-01,PEN,Health Care,322.805,12715102369,true,15,0.58,,unknown,unknown,unknown,,,4700,4,34.27
 2026-09-01,OGN,Health Care,13.77,3616131892,true,9,0.12,,unknown,unknown,unknown,,,10000,7,26.65
 2026-09-01,RAMP,Technology,37.755,2295314545,true,9,0.5,,unknown,unknown,unknown,,,1300,7,25.5
@@ -71,3 +68,4 @@ date,symbol,industry,close,marketCap,vcp,contractions,volatilityRatio,pe,peTrend
 2026-10-15,ULTA,Consumer Discretionary,579,24756575709,true,2,0.28,,unknown,unknown,unknown,,,66820,7,12.16
 2026-11-26,PAYX,Industrials,115.2,41008950490,true,2,0.49,,unknown,unknown,unknown,,,17600,7,11.53
 2026-11-27,PAYX,Industrials,118.49,42180126246,true,2,0.49,,unknown,unknown,unknown,,,17600,7,11.53
+2026-11-30,PAYX,Industrials,118.13,42051973275,true,2,0.49,,unknown,unknown,unknown,,,17600,7,11.53
