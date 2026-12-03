@@ -1,11 +1,4 @@
 date,symbol,industry,entry,rulesPassed,score,ret5,ret10,ret20,maxRunup10,maxDrawdown10,win10
-2026-09-02,PEN,Health Care,323.89,4,37.2,-1.07,-1.54,-1.55,-0.35,-1.75,false
-2026-09-02,SLAB,Technology,219.12,7,34.62,0.34,0.51,0.94,1.11,-0.01,true
-2026-09-02,RAMP,Technology,37.74,7,23.5,-0.03,0.11,-0.25,0.15,-0.32,true
-2026-09-03,AGNCM,Real Estate,25.25,7,36.01,0.4,0.51,-0.16,0.89,-0.28,true
-2026-09-03,SLAB,Technology,220.09,7,34.62,-0.25,-0.17,0.68,0.67,-0.45,false
-2026-09-03,ELC,Utilities,19.46,4,27.48,1.18,-0.36,-3.96,1.18,-0.67,false
-2026-09-03,OGN,Health Care,13.78,7,26,-0.87,-0.76,-0.54,0.04,-1.02,false
 2026-09-04,SLAB,Technology,221.56,7,32.62,-1.11,-0.84,0.43,-0.44,-1.11,false
 2026-09-04,ELC,Utilities,19.44,4,27.48,-0.1,-0.26,-3.45,1.29,-0.57,false
 2026-09-04,OGN,Health Care,13.78,7,26,-1.02,-0.62,-0.47,0.04,-1.02,false
@@ -63,6 +56,7 @@ date,symbol,industry,entry,rulesPassed,score,ret5,ret10,ret20,maxRunup10,maxDraw
 2026-10-13,ULTA,Consumer Discretionary,570.37,7,12.16,3.96,9.48,16.61,11.33,-0.51,true
 2026-10-14,ULTA,Consumer Discretionary,567.47,7,12.16,4.26,10.2,17.08,11.9,2.03,true
 2026-10-15,ULTA,Consumer Discretionary,579,7,12.16,4.13,8.27,12.43,9.67,2.18,true
-2026-11-26,PAYX,Industrials,115.2,7,11.53,,,,2.86,0.09,
-2026-11-27,PAYX,Industrials,118.49,7,11.53,,,,-0.3,-2.69,
-2026-11-30,PAYX,Industrials,118.13,7,11.53,,,,-2.4,-2.4,
+2026-11-26,PAYX,Industrials,115.2,7,11.53,,,,2.86,-0.77,
+2026-11-27,PAYX,Industrials,118.49,7,11.53,,,,-0.3,-3.53,
+2026-11-30,PAYX,Industrials,118.13,7,11.53,,,,-2.4,-3.23,
+2026-12-01,PAYX,Industrials,115.3,7,11.53,,,,-0.86,-0.86,

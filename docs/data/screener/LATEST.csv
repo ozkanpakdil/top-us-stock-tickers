@@ -1,20 +1,22 @@
 symbol,name,industry,close,dayChangePct,volume,volRatio,sma50,smaLong,at20DayHigh,trendUp,trendSkipped,score,vix,employees
-CIRC,Circle8 Group Inc. Common Stock,Uncategorized,0.36,163.16,640256253,45.36,0.31,,true,true,true,253.88,19.4,300
-LIND,Lindblad Expeditions Holdings Inc. Common Stock,Consumer Discretionary,40.56,24.84,13603615,11.84,33.44,25.31,true,true,false,48.52,19.4,1550
-KRSA,Korsana Biosciences Inc. Common Stock,Uncategorized,44.66,10.63,810518,4.69,33.4,,true,true,true,20.01,19.4,19
-ATEX,Anterix Inc. Common Stock,Telecommunications,95.98,14.71,506959,1.75,80.67,66.37,true,true,false,18.22,19.4,64
-RSVR,Reservoir Media Inc. Common Stock,Consumer Discretionary,10.98,8.28,322670,4.52,9.79,9.64,true,true,false,17.31,19.4,100
-NET,Cloudflare Inc. Class A Common Stock,Technology,330.94,11.49,6610717,1.88,318.12,253.46,true,true,false,15.25,19.4,5483
-PANW,Palo Alto Networks Inc. Common Stock,Technology,403.96,10.14,12293242,1.83,368.02,276.57,true,true,false,13.81,19.4,22339
-REPL,Replimune Group Inc. Common Stock,Health Care,24.32,8.14,4184479,1.71,16,10.52,true,true,false,11.56,19.4,465
-FENC,Fennec Pharmaceuticals Inc. Common Stock,Health Care,14.43,5.91,512926,2.47,11.1,9.5,true,true,false,10.85,19.4,35
-FOSL,Fossil Group Inc. Common Stock,Consumer Discretionary,9.25,7.43,1431499,1.51,7.12,5.18,true,true,false,10.46,19.4,4500
-ZIP,ZipRecruiter Inc. Class A Common Stock,Technology,6.755,6.13,1804544,2.1,4.59,3.53,true,true,false,10.32,19.4,800
-ADPT,Adaptive Biotechnologies Corporation Common Stock,Health Care,30.89,7.03,3649474,1.62,27.55,20.28,true,true,false,10.27,19.4,624
-MBBC,Marathon Bancorp Inc. Common Stock,Finance,15.02,6.68,3586,1.7,14.77,14.46,true,true,false,10.07,19.4,31
-ICCC,ImmuCell Corporation Common Stock,Health Care,11.94,4.74,31506,2.44,10.39,9,true,true,false,9.61,19.4,73
-GTN,Gray Media Inc. Common Stock,Industrials,6.605,5.26,2439989,2.04,4.93,4.73,true,true,false,9.34,19.4,9582
-CPHC,Canterbury Park Holding Corporation 'New' Common Stock,Consumer Discretionary,16,2.89,7124,3.05,15.74,15.72,true,true,false,8.99,19.4,746
-CLW,Clearwater Paper Corporation Common Stock,Basic Materials,18.17,2.77,375875,1.73,17.63,16.77,true,true,false,6.23,19.4,1900
-SWIM,Latham Group Inc. Common Stock,Industrials,8.57,2.15,1690568,1.79,7.02,6.37,true,true,false,5.73,19.4,1900
-EL,Estee Lauder Companies Inc. (The) Common Stock,Consumer Discretionary,114.86,2.45,5299852,1.57,103.12,92.6,true,true,false,5.6,19.4,55000
+SN,SharkNinja Inc. Ordinary Shares,Consumer Discretionary,240.43,2.12,19244682,10.26,201.65,150.86,true,true,false,22.65,18.38,4143
+BE,Bloom Energy Corporation Class A Common Stock,Energy,227.205,17.37,41675897,2.33,226.26,223.24,true,true,false,22.04,18.38,2214
+AMPL,Amplitude Inc. Class A Common Stock,Technology,19.41,10.91,4397274,2.36,15.95,10.36,true,true,false,15.63,18.38,795
+BOLD,Boundless Bio Inc. Common Stock,Health Care,2.67,6.8,625201,3.95,2.51,1.96,true,true,false,14.7,18.38,28
+SMC,Summit Midstream Corporation Common Stock,Utilities,35.74,10.51,247202,1.76,30.89,30.83,true,true,false,14.04,18.38,296
+LAW,CS Disco Inc. Common Stock,Technology,6.69,8.78,625976,2.39,5.08,4.3,true,true,false,13.57,18.38,577
+VSTS,Vestis Corporation Common Stock,Consumer Discretionary,15.78,7.93,3283091,2.45,14.29,11.7,true,true,false,12.83,18.38,18150
+TVGN,Tevogen Bio Holdings Inc. Common Stock,Health Care,7.18,8.46,16483,2.08,6.54,6.15,true,true,false,12.62,18.38,18
+GTN,Gray Media Inc. Common Stock,Industrials,6.995,5.9,3574645,2.85,4.98,4.74,true,true,false,11.61,18.38,9582
+CARL,Carlsmed Inc. Common Stock,Health Care,20.57,4.9,352926,2.66,15.61,12.88,true,true,false,10.22,18.38,127
+OBX,Obsidian Therapeutics Inc. Common Stock,Health Care,17.06,5.63,1157766,1.96,13.55,,true,true,true,9.55,18.38,87
+ICCC,ImmuCell Corporation Common Stock,Health Care,12.4,3.85,36456,2.8,10.44,9.03,true,true,false,9.46,18.38,73
+FOSL,Fossil Group Inc. Common Stock,Consumer Discretionary,9.66,4.43,2445921,2.5,7.2,5.21,true,true,false,9.44,18.38,4500
+FENC,Fennec Pharmaceuticals Inc. Common Stock,Health Care,14.79,2.49,594759,2.74,11.18,9.54,true,true,false,7.98,18.38,35
+CODI,D/B/A Compass Diversified Holdings Shares of Beneficial Interest,Consumer Discretionary,14.65,3.72,1383970,2.07,11.5,10.23,true,true,false,7.86,18.38,4097
+LLYVK,Liberty Live Holdings Inc. Series C Liberty Live Group Common Stock,Consumer Discretionary,112.26,2.49,787507,2.51,102.28,99.01,true,true,false,7.5,18.38,300
+REPL,Replimune Group Inc. Common Stock,Health Care,25.35,4.24,3800112,1.52,16.25,10.61,true,true,false,7.28,18.38,465
+LYV,Live Nation Entertainment Inc. Common Stock,Consumer Discretionary,189.13,2.84,3857455,1.63,174.89,168.36,true,true,false,6.11,18.38,34700
+ANGX,Angel Studios Inc. Class A Common Stock,Consumer Discretionary,4.765,2.25,3338811,1.81,4.08,3.68,true,true,false,5.88,18.38,311
+KVYO,Klaviyo Inc. Series A Common Stock,Technology,24.56,2.18,9678334,1.73,19.4,18.11,true,true,false,5.64,18.38,2406
+XHR,Xenia Hotels & Resorts Inc. Common Stock,Consumer Discretionary,22.3,2.39,1395646,1.56,19.91,17.89,true,true,false,5.52,18.38,42
