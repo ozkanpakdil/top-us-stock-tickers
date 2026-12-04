@@ -1,22 +1,47 @@
 symbol,name,industry,close,dayChangePct,volume,volRatio,sma50,smaLong,at20DayHigh,trendUp,trendSkipped,score,vix,employees
-SN,SharkNinja Inc. Ordinary Shares,Consumer Discretionary,240.43,2.12,19244682,10.26,201.65,150.86,true,true,false,22.65,18.38,4143
-BE,Bloom Energy Corporation Class A Common Stock,Energy,227.205,17.37,41675897,2.33,226.26,223.24,true,true,false,22.04,18.38,2214
-AMPL,Amplitude Inc. Class A Common Stock,Technology,19.41,10.91,4397274,2.36,15.95,10.36,true,true,false,15.63,18.38,795
-BOLD,Boundless Bio Inc. Common Stock,Health Care,2.67,6.8,625201,3.95,2.51,1.96,true,true,false,14.7,18.38,28
-SMC,Summit Midstream Corporation Common Stock,Utilities,35.74,10.51,247202,1.76,30.89,30.83,true,true,false,14.04,18.38,296
-LAW,CS Disco Inc. Common Stock,Technology,6.69,8.78,625976,2.39,5.08,4.3,true,true,false,13.57,18.38,577
-VSTS,Vestis Corporation Common Stock,Consumer Discretionary,15.78,7.93,3283091,2.45,14.29,11.7,true,true,false,12.83,18.38,18150
-TVGN,Tevogen Bio Holdings Inc. Common Stock,Health Care,7.18,8.46,16483,2.08,6.54,6.15,true,true,false,12.62,18.38,18
-GTN,Gray Media Inc. Common Stock,Industrials,6.995,5.9,3574645,2.85,4.98,4.74,true,true,false,11.61,18.38,9582
-CARL,Carlsmed Inc. Common Stock,Health Care,20.57,4.9,352926,2.66,15.61,12.88,true,true,false,10.22,18.38,127
-OBX,Obsidian Therapeutics Inc. Common Stock,Health Care,17.06,5.63,1157766,1.96,13.55,,true,true,true,9.55,18.38,87
-ICCC,ImmuCell Corporation Common Stock,Health Care,12.4,3.85,36456,2.8,10.44,9.03,true,true,false,9.46,18.38,73
-FOSL,Fossil Group Inc. Common Stock,Consumer Discretionary,9.66,4.43,2445921,2.5,7.2,5.21,true,true,false,9.44,18.38,4500
-FENC,Fennec Pharmaceuticals Inc. Common Stock,Health Care,14.79,2.49,594759,2.74,11.18,9.54,true,true,false,7.98,18.38,35
-CODI,D/B/A Compass Diversified Holdings Shares of Beneficial Interest,Consumer Discretionary,14.65,3.72,1383970,2.07,11.5,10.23,true,true,false,7.86,18.38,4097
-LLYVK,Liberty Live Holdings Inc. Series C Liberty Live Group Common Stock,Consumer Discretionary,112.26,2.49,787507,2.51,102.28,99.01,true,true,false,7.5,18.38,300
-REPL,Replimune Group Inc. Common Stock,Health Care,25.35,4.24,3800112,1.52,16.25,10.61,true,true,false,7.28,18.38,465
-LYV,Live Nation Entertainment Inc. Common Stock,Consumer Discretionary,189.13,2.84,3857455,1.63,174.89,168.36,true,true,false,6.11,18.38,34700
-ANGX,Angel Studios Inc. Class A Common Stock,Consumer Discretionary,4.765,2.25,3338811,1.81,4.08,3.68,true,true,false,5.88,18.38,311
-KVYO,Klaviyo Inc. Series A Common Stock,Technology,24.56,2.18,9678334,1.73,19.4,18.11,true,true,false,5.64,18.38,2406
-XHR,Xenia Hotels & Resorts Inc. Common Stock,Consumer Discretionary,22.3,2.39,1395646,1.56,19.91,17.89,true,true,false,5.52,18.38,42
+LINK,Interlink Electronics Inc. Common Stock,Technology,4.1105,38.87,605765,12.4,4.11,4.06,true,true,false,63.66,18.46,93
+QNT,Quantinuum Inc. Class A Common Stock,Technology,56.12,43.13,12225322,4.75,39.25,,true,true,true,52.63,18.46,704
+TVGN,Tevogen Bio Holdings Inc. Common Stock,Health Care,9.97,38.86,29852,3.68,6.58,6.2,true,true,false,46.22,18.46,18
+NTSK,Netskope Inc. Class A Common Stock,Technology,37.03,33.73,29016088,4.06,22.12,14.26,true,true,false,41.84,18.46,3281
+IDAI,T Stamp Inc. Class A Common Stock,Technology,2.97,33.78,135793,3.6,2.64,2.56,true,true,false,40.99,18.46,75
+BIIB,Biogen Inc. Common Stock,Health Care,308.12,20.55,5837519,4.46,242.8,208.29,true,true,false,29.46,18.46,7500
+CALC,CalciMedica Inc. Common Stock,Health Care,1.53,23.39,154662,2.16,1.36,0.97,true,true,false,27.71,18.46,12
+HHS,Harte Hanks Inc. Common Stock,Consumer Discretionary,4.45,18.04,207963,4.76,4.15,3.23,true,true,false,27.56,18.46,2069
+OPTXW,Syntec Optics Holdings Inc. Warrant,Technology,1.95,21.87,95405,2.75,1.59,1.51,true,true,false,27.37,18.46,164
+ANTX,AN2 Therapeutics Inc. Common Stock,Health Care,6.31,23,504925,1.69,4.56,4.24,true,true,false,26.38,18.46,21
+SBCWW,SBC Medical Group Holdings Incorporated Warrants,Health Care,1.1201,21.09,53121,1.71,0.5,0.32,true,true,false,24.51,18.46,863
+AOUT,American Outdoor Brands Inc. Common Stock ,Consumer Discretionary,20.62,15.55,590868,3.86,17.69,12.31,true,true,false,23.27,18.46,267
+SI,Shoulder Innovations Inc. Common Stock,Health Care,24.18,15.47,453706,3.52,19.55,18.2,true,true,false,22.51,18.46,75
+SAIC,Science Applications International Corporation Common Stock,Technology,168.875,14.27,1749180,4,140.45,114.47,true,true,false,22.27,18.46,23000
+PANW,Palo Alto Networks Inc. Common Stock,Technology,461.965,16.2,20055940,2.93,370.44,279.07,true,true,false,22.05,18.46,22339
+ZS,Zscaler Inc. Common Stock,Technology,303.01,17.5,6959319,1.94,220.33,171.12,true,true,false,21.38,18.46,8700
+SAIL,SailPoint Inc. Common Stock,Technology,27.455,17.23,10190579,2.06,20.91,16.59,true,true,false,21.35,18.46,3229
+CARL,Carlsmed Inc. Common Stock,Health Care,23.895,16.16,244255,1.84,15.77,12.93,true,true,false,19.84,18.46,127
+TENB,Tenable Holdings Inc. Common Stock,Technology,55.97,15.31,7841815,2.24,42.08,30.44,true,true,false,19.8,18.46,1995
+NWL,Newell Brands Inc. Common Stock,Industrials,6.7,14.33,13177273,2.39,5.62,4.94,true,true,false,19.12,18.46,21900
+NET,Cloudflare Inc. Class A Common Stock,Technology,373.66,12.33,9933287,2.73,319.09,255.16,true,true,false,17.8,18.46,5483
+FTNT,Fortinet Inc. Common Stock,Technology,164.46,13.03,10565859,2.21,159.22,129.75,true,true,false,17.45,18.46,15540
+GTLB,GitLab Inc. Class A Common Stock,Technology,54.23,14,5708754,1.61,50.3,35.46,true,true,false,17.23,18.46,2580
+IRWD,Ironwood Pharmaceuticals Inc. Class A Common Stock,Health Care,6.07,12.2,6261653,2.41,4.2,4.03,true,true,false,17.02,18.46,100
+BAH,Booz Allen Hamilton Holding Corporation Common Stock,Consumer Discretionary,98.08,12.64,3849043,2.06,79.6,77.1,true,true,false,16.77,18.46,31000
+CACI,CACI International Inc. Class A Common Stock,Technology,705.43,11.71,424251,1.86,625.4,577.12,true,true,false,15.43,18.46,27000
+OBIO,Orchestra BioMed Holdings Inc. Ordinary Shares,Health Care,7.94,9.52,867745,1.9,6.16,4.81,true,true,false,13.32,18.46,86
+NABL,N-able Inc. Common Stock,Technology,5.52,6.05,5047173,2.99,4.72,4.43,true,true,false,12.04,18.46,1918
+VOR,Vor Biopharma Inc. Common Stock,Health Care,21.64,4.59,3796278,3.54,19.41,17.57,true,true,false,11.66,18.46,76
+CSCO,Cisco Systems Inc. Common Stock (DE),Telecommunications,109.08,7.28,34236667,1.73,105.19,101.43,true,true,false,10.73,18.46,82400
+CVLT,Commvault Systems Inc. Common Stock,Technology,174.56,6.87,1254669,1.86,156.86,122.54,true,true,false,10.59,18.46,3300
+TLS,Telos Corporation Common Stock,Technology,9.5,7.22,1532004,1.53,5.62,4.75,true,true,false,10.28,18.46,525
+RDI,Reading International Inc Class A Common Stock,Consumer Discretionary,2.01,3.08,122949,3.56,1.83,1.44,true,true,false,10.2,18.46,2025
+PLUS,ePlus inc. Common Stock,Technology,103.58,6.17,411216,1.9,94.11,86.33,true,true,false,9.98,18.46,2173
+GDYN,Grid Dynamics Holdings Inc. Class A Common Stock,Technology,14.73,4.62,3391252,2.38,10.4,7.59,true,true,false,9.38,18.46,4559
+BOX,Box Inc. Class A Common Stock,Technology,48.04,5.17,5423987,2.06,40.22,30.31,true,true,false,9.3,18.46,2912
+ICCC,ImmuCell Corporation Common Stock,Health Care,12.78,3.06,41520,3.05,10.5,9.06,true,true,false,9.16,18.46,73
+ASUR,Asure Software Inc Common Stock,Technology,11.87,6.08,324894,1.52,8.75,8.63,true,true,false,9.12,18.46,641
+NRC,National Research Corporation Common Stock (Delaware),Health Care,27.09,3.99,276958,2.43,23.01,19.67,true,true,false,8.85,18.46,357
+SWBI,Smith & Wesson Brands Inc. Common Stock,Industrials,16.45,4.98,1101304,1.86,14.64,14.23,true,true,false,8.69,18.46,1386
+S,SentinelOne Inc. Class A Common Stock,Technology,26.57,2.31,25333752,2.3,23.93,18.35,true,true,false,6.91,18.46,2800
+CHYM,Chime Financial Inc. Class A Common Stock,Finance,35.5,3.41,9916810,1.68,30.12,24.66,true,true,false,6.77,18.46,1519
+EML,Eastern Company (The) Common Stock,Consumer Discretionary,32.99,2.17,24816,2.23,26.98,23.56,true,true,false,6.62,18.46,1246
+ELAN,Elanco Animal Health Incorporated Common Stock,Health Care,27.27,2.96,8964723,1.64,24.06,23.88,true,true,false,6.24,18.46,9900
+PVH,PVH Corp. Common Stock,Industrials,100.15,2.9,1264303,1.57,86.4,79.7,true,true,false,6.04,18.46,26000
+VSTS,Vestis Corporation Common Stock,Consumer Discretionary,16.12,2.15,2470697,1.89,14.34,11.75,true,true,false,5.94,18.46,18150
