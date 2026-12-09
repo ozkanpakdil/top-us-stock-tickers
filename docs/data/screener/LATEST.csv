@@ -1,1 +1,24 @@
 symbol,name,industry,close,dayChangePct,volume,volRatio,sma50,smaLong,at20DayHigh,trendUp,trendSkipped,score,vix,employees
+HSCSW,HeartSciences Inc. Warrant,Health Care,0.1687,176.56,7000,2.02,0.07,0.07,true,true,false,180.6,20.84,14
+SPWR,SunPower Inc. Common Stock,Technology,5.29,46.13,4510034,1.64,0.96,0.9,true,true,false,49.42,20.84,785
+SENS,Senseonics Holdings Inc. Common Stock,Health Care,12.07,26.92,2413027,2.76,9.17,7.61,true,true,false,32.43,20.84,130
+LUNG,Pulmonx Corporation Common Stock,Health Care,3.44,25.09,2147526,2.83,2.33,1.79,true,true,false,30.75,20.84,296
+YEXT,Yext Inc. Common Stock,Technology,8.81,14.12,2365883,3.19,7.24,5.49,true,true,false,20.5,20.84,1120
+WLYB,John Wiley & Sons Inc. Common Stock,Consumer Discretionary,52.57,10.46,8301,4.34,50.06,44.57,true,true,false,19.15,20.84,4500
+UNFI,United Natural Foods Inc. Common Stock,Consumer Discretionary,55.57,14.18,1378604,2.41,47.47,46.45,true,true,false,18.99,20.84,23431
+WLY,John Wiley & Sons Inc. Common Stock,Consumer Discretionary,53.34,13.34,958943,2.43,49.77,44.37,true,true,false,18.21,20.84,4500
+ATEN,A10 Networks Inc. Common Stock,Telecommunications,40.18,9.6,3163668,2.42,28.4,27.2,true,true,false,14.45,20.84,494
+QNST,QuinStreet Inc. Common Stock,Real Estate,22.09,9.03,2144969,2.53,17.32,14.99,true,true,false,14.09,20.84,1074
+EXTR,Extreme Networks Inc. Common Stock,Telecommunications,30.6,9.4,3826259,2.34,24.25,22.5,true,true,false,14.08,20.84,2894
+OOMA,Ooma Inc. Common Stock,Technology,22.79,9.04,812141,2.51,19.43,17.94,true,true,false,14.07,20.84,1420
+FTNT,Fortinet Inc. Common Stock,Technology,184.55,9.58,10639119,2.07,159.28,131.2,true,true,false,13.72,20.84,15540
+LFTO,Liftoff Mobile Inc. Common Stock,Technology,26.2,5.94,2763965,2.13,18.82,,true,true,true,10.21,20.84,652
+NTSK,Netskope Inc. Class A Common Stock,Technology,37.23,6.4,13851635,1.83,23.2,14.6,true,true,false,10.07,20.84,3281
+CSCO,Cisco Systems Inc. Common Stock (DE),Telecommunications,117.01,5.73,34028188,1.7,105.44,101.9,true,true,false,9.13,20.84,82400
+FFIV,F5 Inc. Common Stock,Telecommunications,412.71,4.24,2116699,2.25,393.2,363.69,true,true,false,8.75,20.84,6645
+BAH,Booz Allen Hamilton Holding Corporation Common Stock,Consumer Discretionary,109.2,3.3,5589764,2.69,81.36,77.39,true,true,false,8.67,20.84,31000
+BR,Broadridge Financial Solutions Inc. Common Stock,Real Estate,196.54,5.24,1689003,1.7,177.89,166.51,true,true,false,8.64,20.84,16000
+BNED,Barnes & Noble Education Inc Common Stock,Consumer Discretionary,13.56,4.87,328832,1.78,12.55,10.96,true,true,false,8.44,20.84,3782
+MPLX,MPLX LP Common Units Representing Limited Partner Interests,Energy,59.1,3.61,3767661,2.32,57.31,57.26,true,true,false,8.25,20.84,5762
+S,SentinelOne Inc. Class A Common Stock,Technology,33.675,4.55,19427698,1.56,24.46,18.63,true,true,false,7.68,20.84,2900
+NDAQ,Nasdaq Inc. Common Stock,Finance,115.99,3.22,7013924,2.11,101.77,91.99,true,true,false,7.44,20.84,9593
